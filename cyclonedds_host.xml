@@ -5,14 +5,14 @@
   <Domain Id="any">
     <General>
       <Interfaces>
-        <NetworkInterface name="wlp2s0" priority="default" multicast="false" />
+        <NetworkInterface name="eth0" priority="default" multicast="false" />
       </Interfaces>
       <AllowMulticast>false</AllowMulticast>
       <MaxMessageSize>65500B</MaxMessageSize>
     </General>
     <Discovery>
       <Peers>
-        <Peer Address="192.168.8.176"/> <!-- PC2 -->
+        <Peer Address="192.168.123.164"/> <!-- PC2 -->
       </Peers>
     </Discovery>
     <Tracing>
