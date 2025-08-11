@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>g1_dex3_interface</name>
+  <version>0.1.0</version>
+  <description>Unitree G1 joint state publisher and Dex3 controller.</description>
+
+  <maintainer email="keremkahraman53@gmail.com">Muhammed Kerem Kahraman</maintainer>
+  <license>None</license>
+
+  <!-- Core build tool -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- ROS2 core dependencies -->
+  <depend>rclcpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+
+  <!-- Unitree custom messages -->
+  <depend>unitree_hg</depend>
+
+  <!-- URDF and robot model -->
+  <depend>urdf</depend>
+  <depend>kdl_parser</depend>
+
+  <!-- OpenCV dependency -->
+  <depend>OpenCV</depend>
+
+  <!-- Perception message types -->
+  <depend>vision_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>image_transport</depend>
+  <depend>message_filters</depend>
+  <depend>pcl_conversions</depend>
+  <depend>pcl_msgs</depend>
+
+  <!-- ament_index_cpp for resource lookup -->
+  <depend>ament_index_cpp</depend>
+
+  <!-- Export information for build tools -->
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
